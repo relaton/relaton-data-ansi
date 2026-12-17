@@ -1,0 +1,52 @@
+---
+id: X91012003R20XXISO6166
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Securities Identification Numbering System (ISIN)
+source:
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+docidentifier:
+- content: X9.101-2003 (R20XX)/ISO 6166
+  type: ANSI
+  primary: true
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'ASC X9 Program of Work Rev-2.4 (as of 2025-01-27), section 5.2, item 54,
+    page 14: X9.101-2003 (R20XX)/ISO 6166 International Securities Identification
+    Numbering System (ISIN)'
+  type: provenance
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: active
+  substage:
+    content: program-of-work
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

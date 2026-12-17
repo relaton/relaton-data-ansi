@@ -1,0 +1,122 @@
+= relaton-data-ansi
+
+Bibliographic data of ANSI and ASC X9 documents in Relaton YAML format, for
+the https://github.com/relaton/relaton[relaton] ANSI flavor.
+
+== Scope and sources
+
+The dataset is generated from the ASC X9 rows of ANSI's official lists and
+ASC X9's Program of Work:
+
+* *Approved American National Standards* (PDF title `Approved ANS 2026Oct`,
+  reported as of 2026-10-20):
+  https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Approved%20ANS.pdf
+* *Proposed American National Standards* (PDF title `Proposed ANS 2025Jul`,
+  reported as of 2025-07-21):
+  https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf
+* *ASC X9 Program of Work*, POW-2025-V4, Rev-2.4, dated 2025-01-27:
+  https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+
+`share.ansi.org` answers scripted requests with a Cloudflare challenge (HTTP
+403). The crawler tries the official URL first, then retrieves the newest
+Internet Archive capture of that exact URL and records both URLs, the capture
+timestamp, the document's own "as of" date and the file SHA-256 in
+`provenance/sources.json`. No Excel copy of the two ANSI lists was present in
+the available captures; the official PDF lists are parsed.
+
+Only ASC X9 (Accredited Standards Committee X9, Inc.) entries are extracted
+from the ANSI lists. This snapshot (retrieved 2026-12-17) contains 99
+approved entries, 85 proposed entries, 131 Program of Work section 5.2 items
+and 1 curated record: 316 records total. `index-v2.yaml` indexes the 87
+designations `Pubid::Ansi` parses; the remaining 229 records stay in `data/`
+(BSR drafts, placeholder years and compound joint designations). The ISO
+international standards list at POW section 12.2 is excluded (they are ISO,
+not ANSI X9, records).
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per record
+`curated/`:: hand-curated gap records plus `curated/provenance.json`
+`provenance/sources.json`:: source documents, URLs, capture, hashes and counts
+`provenance/records.json`:: per-record source document, page, row and row text
+`index-v2.yaml`:: pubid-backed index (`Pubid::Ansi::Identifier`) of parseable primary designations
+`extractors`:: `crawler.rb` and `lib/ansi_data/*`
+
+== Record fields and status mapping
+
+* `docidentifier`: primary designation with the ANSI list's `(Ryyyy)` /
+  `(Syyyy)` reaffirmation/stabilisation suffix removed (for example
+  `ANSI X9.100-10-2021`); the listed designation is preserved in the
+  provenance row text. Proposed entries keep their source `BSR ` / `BSR/`
+  prefix.
+* `title`: factual title from the source list, without the action parenthetical.
+* `date`: `published` at the edition year carried in the designation and, for
+  approved entries, `approved` at the PDF's Final Action date.
+* `contributor`: publisher `Accredited Standards Committee X9, Inc.`
+  (`ASC X9`).
+* `type`: `standard`, `techreport` (X9 TR items) or `misc` (SD/TG supporting
+  documents) for Program of Work records.
+* `status`:
+  ** Approved ANS entry: `stage: approved`, `substage` from the action
+     (`reaffirmation`, `revision`, `stabilized-maintenance`,
+     `new-standard`, `identical-national-adoption`, `national-adoption`,
+     `withdrawal`).
+  ** Proposed ANS entry: `stage: proposed`, `substage` from the list state
+     (`new-project-initiated`, `public-review-open`,
+     `public-review-completed`). The action parenthetical is in a `note`.
+  ** Program of Work section 5.2 item: `stage: active`,
+     `substage: program-of-work` (the PDF describes these as documents
+     maintained by X9; it gives no per-item approval status).
+  ** Curated `ANSI X9.62-2005`: `stage: superseded`,
+     `substage: replaced-by-ANSI-X9.142-2020`, with an `obsoletedBy`
+     relation; the X9 press release states X9.142 replaces X9.62-2005.
+* `note`: `provenance` (document, page/row and the source row text),
+  `action` (when present), and `rights` (citation metadata only, no
+  abstract or full document text).
+
+The list PDFs are two-column and have no table row number, so `row` in
+`provenance/records.json` is the ordinal entry in the source (X9 entry N for
+the ANS lists, item N of section 5.2 for the POW). Duplicate source rows
+(for example two `BSR X9.121-202x` rows with different review states) are
+retained and given deterministic `-2` id/file suffixes.
+
+== Curated gap records
+
+`curated/ansix9622005.yaml` keeps `ANSI X9.62-2005`, which is not in the
+current Approved/Proposed lists. Its bibliographic metadata comes from the
+archived official ANSI Webstore page; its `superseded` status and
+`obsoletedBy` relation come from ASC X9's 2020-10-06 press release for
+X9.142. Add new gap records as canonical Relaton YAML in `curated/` and add
+their provenance entry to `curated/provenance.json`.
+
+== Extract and validate
+
+Requires `pdftotext` and `pdfinfo` from poppler-utils.
+
+[source,sh]
+----
+bundle install
+bundle exec ruby crawler.rb          # fetch sources, extract, write data + provenance
+bundle exec ruby check_data.rb       # Relaton::Bib::Item round-trip check
+bundle exec rspec                    # dataset checks
+----
+
+Pass `--approved PATH`, `--proposed PATH` and `--pow PATH` to `crawler.rb`
+to extract from local copies instead of downloading. The weekly `Crawler`
+workflow runs the same crawler and commits `data/`, `provenance/` and
+`index-v2.yaml`; `check_data` validates every push and pull request.
+
+== Known limitations
+
+* The newest Proposed ANS capture available from the Internet Archive is
+  the 2025-07-21 list; the live ANSI folder is behind Cloudflare. Re-run
+  when a newer capture or direct access is available.
+* The POW URL is pinned to `POW-2025-V4` in `lib/ansi_data/sources.rb`
+  because X9's download page is form-gated; update that constant when X9
+  publishes a new Program of Work.
+* POW subcommittee "Current Standard Projects" lists repeat the section 5.2
+  designations (often older editions) and are not emitted as separate
+  records; section 5.2 is the canonical POW list.
+* `index-v2.yaml` skips designations `Pubid::Ansi` cannot parse (BSR drafts,
+  placeholder years such as `202x`/`20XX`, and compound joint designations);
+  their records remain in `data/`.

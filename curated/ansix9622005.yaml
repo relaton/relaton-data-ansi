@@ -1,0 +1,66 @@
+---
+id: ANSIX9622005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public Key Cryptography for the Financial Services Industry, The Elliptic
+    Curve Digital Signature Algorithm (ECDSA)
+source:
+- type: src
+  content: https://web.archive.org/web/20190208000221/https://webstore.ansi.org/Standards/ASCX9/ANSIX9622005
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2020/10/X9-142-Public-Key-Cryptography-ASC-X9-Press-Release.pdf
+docidentifier:
+- content: ANSI X9.62-2005
+  type: ANSI
+  primary: true
+docnumber: X9.62-2005
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: Archived ANSI Webstore page for ANSI X9.62-2005, captured 2019-02-08. Not
+    in the Approved ANS 2026Oct list; see curated/provenance.json.
+  type: provenance
+- content: 'ASC X9 press release (2020-10-06): ANSI X9.142 replaces X9.62-2005.'
+  type: replacement
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: superseded
+  substage:
+    content: replaced-by-ANSI-X9.142-2020
+relation:
+- type: obsoletedBy
+  description:
+    content: Replaced by ANSI X9.142-2020
+  bibitem:
+    docidentifier:
+    - content: ANSI X9.142-2020
+      type: ANSI
+      primary: true
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

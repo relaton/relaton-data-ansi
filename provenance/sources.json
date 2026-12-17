@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "repository": "relaton/relaton-data-ansi",
+    "generator": "bundle exec ruby crawler.rb",
+    "retrieved_at": "2026-12-17T04:02:45Z",
+    "license_note": "Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists; no abstract or full document text is reproduced. Standards remain copyrighted by their publishers."
+  },
+  "sources": {
+    "approved-ans": {
+      "key": "approved-ans",
+      "document_id": "Approved ANS 2026Oct",
+      "title": "Approved American National Standards",
+      "official_url": "https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Approved%20ANS.pdf",
+      "retrieval_url": "https://web.archive.org/web/20261021055819id_/https://share.ansi.org/shared%20documents/standards%20activities/american%20national%20standards/approved%20and%20proposed%20ans%20lists/approved%20ans.pdf",
+      "capture_timestamp": "20261021055819",
+      "retrieved_at": "2026-12-17T04:02:55Z",
+      "as_of": "2026-10-20",
+      "sha256": "0f1b1cd31912d59eb7f32c490c3592ed65c9e2f0a6c768c82d103f77fb8f436f",
+      "bytes": 5247018,
+      "page_count": 774,
+      "license_note": "Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists; no abstract or full document text is reproduced. Standards remain copyrighted by their publishers.",
+      "parsed_x9_entries": 99
+    },
+    "proposed-ans": {
+      "key": "proposed-ans",
+      "document_id": "Proposed ANS 2025Jul",
+      "title": "Proposed American National Standards",
+      "official_url": "https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf",
+      "retrieval_url": "https://web.archive.org/web/20250723065706id_/https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf",
+      "capture_timestamp": "20250723065706",
+      "retrieved_at": "2026-12-17T04:03:07Z",
+      "as_of": "2025-07-21",
+      "sha256": "b8e8b2cf0ec14f8744c56e870c829f09e61e8a570e5e86b0ea886157e7f697cf",
+      "bytes": 3120195,
+      "page_count": 409,
+      "license_note": "Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists; no abstract or full document text is reproduced. Standards remain copyrighted by their publishers.",
+      "parsed_x9_entries": 85
+    },
+    "x9-pow": {
+      "key": "x9-pow",
+      "document_id": "ASC X9 Program of Work Rev-2.4",
+      "title": "ASC X9 Program of Work",
+      "official_url": "https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf",
+      "retrieval_url": "https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf",
+      "capture_timestamp": null,
+      "retrieved_at": "2026-12-17T04:03:07Z",
+      "as_of": "2025-01-27",
+      "sha256": "4a37a8345d67ffbe4f219679e70f946be413ab6eae9368c00e5cb70ae1e916e7",
+      "bytes": 879716,
+      "page_count": 49,
+      "license_note": "Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists; no abstract or full document text is reproduced. Standards remain copyrighted by their publishers.",
+      "parsed_x9_items": 131
+    }
+  },
+  "curated_sources": {
+    "ANSI X9.62-2005": {
+      "url": "https://web.archive.org/web/20190208000221/https://webstore.ansi.org/Standards/ASCX9/ANSIX9622005",
+      "replacement_source": "https://x9.org/wp-content/uploads/2020/10/X9-142-Public-Key-Cryptography-ASC-X9-Press-Release.pdf",
+      "note": "Curated gap record; not present in the current ANSI list snapshots."
+    }
+  },
+  "counts": {
+    "approved": 99,
+    "proposed": 85,
+    "pow": 131,
+    "curated": 1,
+    "total": 316,
+    "indexed": 87,
+    "unindexed": 229
+  }
+}

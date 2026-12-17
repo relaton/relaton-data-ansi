@@ -1,0 +1,59 @@
+---
+id: ANSIX91452021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for Financial Instrument Identification
+source:
+- type: pdf
+  content: https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Approved%20ANS.pdf
+- type: archive
+  content: https://web.archive.org/web/20261021055819id_/https://share.ansi.org/shared%20documents/standards%20activities/american%20national%20standards/approved%20and%20proposed%20ans%20lists/approved%20ans.pdf
+docidentifier:
+- content: ANSI X9.145-2021
+  type: ANSI
+  primary: true
+docnumber: X9.145-2021
+date:
+- type: published
+  at: '2021'
+- type: approved
+  at: '2021-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'Approved ANS 2026Oct (as of 2026-10-20), page 81, entry 65: ANSI X9.145-2021,
+    Framework for Financial Instrument Identification (new standard) PINS: Jul 26,
+    2019 | Public Review: Jan 8, 2021 | Final Action: Jul 29, 2021 Approved'
+  type: provenance
+- content: new standard
+  type: action
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: approved
+  substage:
+    content: new-standard
+ext:
+  doctype:
+    content: standard
+  flavor: ansi
