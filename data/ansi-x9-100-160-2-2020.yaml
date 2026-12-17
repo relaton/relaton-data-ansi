@@ -1,0 +1,60 @@
+---
+id: ANSIX910016022020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Magnetic Ink Printing (MICR) - Part 2: EPC Field Use'
+source:
+- type: pdf
+  content: https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Approved%20ANS.pdf
+- type: archive
+  content: https://web.archive.org/web/20261021055819id_/https://share.ansi.org/shared%20documents/standards%20activities/american%20national%20standards/approved%20and%20proposed%20ans%20lists/approved%20ans.pdf
+docidentifier:
+- content: ANSI X9.100-160-2-2020
+  type: ANSI
+  primary: true
+docnumber: X9.100-160-2-2020
+date:
+- type: published
+  at: '2020'
+- type: approved
+  at: '2025-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'Approved ANS 2026Oct (as of 2026-10-20), page 78, entry 10: ANSI X9.100-160-2-2020
+    (R2025), Magnetic Ink Printing (MICR) - Part 2: EPC Field Use (reaffirmation of
+    ANSI X9.100-160-2-2020) PINS: May 9, 2025 | Public Review: Jun 20, 2025 | Final
+    Action: Aug 7, 2025 Approved'
+  type: provenance
+- content: reaffirmation of ANSI X9.100-160-2-2020
+  type: action
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: approved
+  substage:
+    content: reaffirmation
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

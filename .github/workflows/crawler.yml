@@ -1,0 +1,51 @@
+name: Crawler
+
+# Refresh the ANSI / ASC X9 dataset from the official PDF lists.
+# share.ansi.org rejects scripted downloads with a Cloudflare challenge, so
+# crawler.rb falls back to the latest Internet Archive capture of the exact
+# ANSI list URL and records both URLs in provenance/sources.json.
+on:
+  schedule:
+    # Weekly, Monday morning UTC. ANSI updates the Approved/Proposed ANS lists
+    # weekly; a daily run would mostly re-fetch unchanged snapshots.
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install poppler-utils
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+
+      - name: Extract ANSI / X9 catalogue
+        run: bundle exec ruby crawler.rb
+
+      - name: Validate YAML round-trip
+        run: bundle exec ruby check_data.rb
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data provenance/sources.json provenance/records.json
+          if [ -f index-v2.yaml ]; then
+            git add index-v2.yaml
+          fi
+          if git diff --staged --quiet; then
+            echo "Data unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit -m "Refresh ANSI/X9 catalogue data"
+          git push

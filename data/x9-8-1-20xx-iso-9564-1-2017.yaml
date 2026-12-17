@@ -1,0 +1,55 @@
+---
+id: X98120XXISO956412017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "(Identical Adoption) Financial Services – Personal identification number
+    (PIN) management and security — Part 1: Basic principles and requirements for
+    PINs in card-based systems"
+source:
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+docidentifier:
+- content: X9.8-1-20XX/ISO 9564-1-2017
+  type: ANSI
+  primary: true
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'ASC X9 Program of Work Rev-2.4 (as of 2025-01-27), section 5.2, item 118,
+    page 16: X9.8-1-20XX/ISO 9564-1-2017 (Identical Adoption) Financial Services –
+    Personal identification number (PIN) management and security — Part 1: Basic principles
+    and requirements for PINs in card-based systems'
+  type: provenance
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: active
+  substage:
+    content: program-of-work
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

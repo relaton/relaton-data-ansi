@@ -1,0 +1,54 @@
+---
+id: BSRX9146202X
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantum-Safe TLS Handshake Extension
+source:
+- type: pdf
+  content: https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf
+- type: archive
+  content: https://web.archive.org/web/20250723065706id_/https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf
+docidentifier:
+- content: BSR X9.146-202X
+  type: ANSI
+  primary: true
+docnumber: X9.146-202X
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'Proposed ANS 2025Jul (as of 2025-07-21), page 52, entry 36: BSR X9.146-202X,
+    Quantum-Safe TLS Handshake Extension (new standard) PINS: May 29, 2020 | New Project
+    Initiated'
+  type: provenance
+- content: new standard
+  type: action
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: proposed
+  substage:
+    content: new-project-initiated
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

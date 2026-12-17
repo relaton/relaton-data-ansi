@@ -1,0 +1,747 @@
+---
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '10'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-10-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '110'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-110-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '111'
+    year: '2025'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-111-2025.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '120'
+    year: '2015'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-120-2015.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '130'
+    year: '2011'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-130-2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '140'
+    year: '2018'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-140-2018.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '150'
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-150-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '151'
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-151-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '161'
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-161-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '170'
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-170-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '180'
+    year: '2006'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-180-2006.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '181'
+    year: '2014'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-181-2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '182'
+    year: '2011'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-182-2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '183'
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-183-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '187'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-187-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '188'
+    year: '2023'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-188-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '189'
+    year: '2019'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-189-2019.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '20'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-20-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.100
+    part: '30'
+    year: '2011'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-100-30-2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.102
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-102-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.103
+    year: '2004'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-103-2004.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.104
+    part: '1'
+    year: '2004'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-104-1-2004.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.104
+    part: '2'
+    year: '2004'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-104-2-2004.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.110
+    year: '2008'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-110-2008.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.111
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-111-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.112
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-112-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.112
+    part: '2'
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-112-2-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.112
+    part: '3'
+    year: '2018'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-112-3-2018.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.117
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-117-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.119
+    part: '1'
+    year: '2025'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-119-1-2025.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.119
+    part: '2'
+    year: '2025'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-119-2-2025.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.12
+    year: '1991'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-12-1991.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.121
+    year: '2016'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-121-2016.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.122
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-122-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.124
+    part: '1'
+    year: '2023'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-124-1-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.124
+    part: '2'
+    year: '2018'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-124-2-2018.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.124
+    part: '5'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-124-5-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.125
+    year: '2024'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-125-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.129
+    year: '2017'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-129-2017.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.129
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-129-2020-2.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.129
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-129-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.131
+    year: '2015'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-131-2015.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.134
+    part: '2'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-134-2-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.134
+    part: '3'
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-134-3-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.134
+    part: '4'
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-134-4-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.134
+    part: '5'
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-134-5-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.138
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-138-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.141
+    part: '1'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-141-1-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.141
+    part: '2'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-141-2-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.142
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-142-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.143
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-143-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.144
+    year: '2025'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-144-2025.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.145
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-145-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.147
+    year: '2025'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-147-2025.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.148
+    year: '2024'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-148-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.149
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-149-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.150
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-150-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.152
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-152-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.156
+    part: '2'
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-156-2-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.24
+    part: '1'
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-24-1-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.24
+    part: '2'
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-24-2-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.24
+    part: '3'
+    year: '2017'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-24-3-2017.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.44
+    year: '2007'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-44-2007.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.58
+    year: '2024'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-58-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.59
+    year: '2006'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-59-2006.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.6
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-6-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.62
+    year: '2005'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansix9622005.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.63
+    year: '2011'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-63-2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.69
+    year: '2023'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-69-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.73
+    year: '2023'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-73-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.80
+    year: '2020'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-80-2020.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.82
+    part: '1'
+    year: '2023'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-82-1-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.82
+    part: '3'
+    year: '2007'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-82-3-2007.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.82
+    part: '4'
+    year: '2011'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-82-4-2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.84
+    year: '2026'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-84-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.92
+    part: '1'
+    year: '2009'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-92-1-2009.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.93
+    part: '1'
+    year: '2014'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-93-1-2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.93
+    part: '1'
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-93-1-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.93
+    part: '2'
+    year: '2014'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-93-2-2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.93
+    part: '2'
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-93-2-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.95
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-95-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.97
+    part: '1'
+    year: '2009'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-97-1-2009.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.97
+    part: '1'
+    year: '2024'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-97-1-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.97
+    part: '2'
+    year: '2009'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-97-2-2009.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.97
+    part: '2'
+    year: '2024'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-97-2-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.98
+    year: '2010'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-98-2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: X9.99
+    year: '2009'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  :file: data/ansi-x9-99-2009.yaml

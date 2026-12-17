@@ -1,0 +1,49 @@
+---
+id: X982320XXR2017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Random Number Generation Part 3: Deterministic Random Bit Generator Mechanisms'
+source:
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+docidentifier:
+- content: X9.82-3-20XX (R2017)
+  type: ANSI
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'ASC X9 Program of Work Rev-2.4 (as of 2025-01-27), section 5.2, item 121,
+    page 16: X9.82-3-20XX (R2017) Random Number Generation Part 3: Deterministic Random
+    Bit Generator Mechanisms'
+  type: provenance
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: active
+  substage:
+    content: program-of-work
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

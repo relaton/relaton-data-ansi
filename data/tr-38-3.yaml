@@ -1,0 +1,50 @@
+---
+id: TR383
+schema_version: v1.5.6
+type: techreport
+title:
+- language: en
+  script: Latn
+  content: 'TR/ISO 20022-3 TS Financial Services - Universal Financial Industry Message
+    Scheme Part 3: ISO 20022 Modelling Guidelines'
+source:
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+docidentifier:
+- content: TR-38-3
+  type: ANSI
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'ASC X9 Program of Work Rev-2.4 (as of 2025-01-27), section 5.2, item 7,
+    page 12: TR-38-3 TR/ISO 20022-3 TS Financial Services - Universal Financial Industry
+    Message Scheme Part 3: ISO 20022 Modelling Guidelines'
+  type: provenance
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: active
+  substage:
+    content: program-of-work
+ext:
+  doctype:
+    content: technical-report
+  flavor: ansi

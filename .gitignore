@@ -1,0 +1,10 @@
+Gemfile.lock
+.bundle/
+vendor/
+.vscode/
+.claude/settings.local.json
+spec/examples.txt
+# Relaton::Index Marshal cache, written by a local index lookup
+*.yaml.ms
+# Downloaded source PDFs (never committed; see provenance/sources.json)
+tmp/

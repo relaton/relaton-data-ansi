@@ -1,0 +1,14 @@
+{
+  "ANSIX9622005": {
+    "source_id": "curated",
+    "source_document": "Archived ANSI Webstore product page for ANSI X9.62-2005 (Internet Archive capture 2019-02-08)",
+    "source_url": "https://webstore.ansi.org/Standards/ASCX9/ANSIX9622005",
+    "retrieval_url": "https://web.archive.org/web/20190208000221/https://webstore.ansi.org/Standards/ASCX9/ANSIX9622005",
+    "retrieved_at": "2026-12-17",
+    "document_as_of": "2019-02-08",
+    "locator": "archived webstore product page; replacement by ANSI X9.142-2020 confirmed by ASC X9 press release (2020-10-06)",
+    "row_text": "ANSI X9.62:2005 - Public Key Cryptography for the Financial Services Industry, The Elliptic Curve Digital Signature Algorithm (ECDSA)",
+    "license_note": "Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists; no abstract or full document text is reproduced. Standards remain copyrighted by their publishers.",
+    "note": "Curated gap record: ANSI X9.62-2005 is absent from the Approved ANS 2026Oct list; ASC X9 states X9.142 replaces X9.62-2005."
+  }
+}
