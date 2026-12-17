@@ -1,0 +1,48 @@
+---
+id: X910012020XXR2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bank Deposit Tickets
+source:
+- type: pdf
+  content: https://x9.org/wp-content/uploads/2026/01/POW-2025-V4.pdf
+docidentifier:
+- content: X9.100-120-20XX (R2021)
+  type: ANSI
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'ASC X9 Program of Work Rev-2.4 (as of 2025-01-27), section 5.2, item 35,
+    page 13: X9.100-120-20XX (R2021) Bank Deposit Tickets'
+  type: provenance
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: active
+  substage:
+    content: program-of-work
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

@@ -1,0 +1,55 @@
+---
+id: BSRX924202X
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Retail Financial Services - Key Management
+source:
+- type: pdf
+  content: https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf
+- type: archive
+  content: https://web.archive.org/web/20250723065706id_/https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Proposed%20ANS.pdf
+docidentifier:
+- content: BSR X9.24-202x
+  type: ANSI
+  primary: true
+docnumber: X9.24-202x
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'Proposed ANS 2025Jul (as of 2025-07-21), page 52, entry 44: BSR X9.24-202x,
+    Retail Financial Services - Key Management (revision, redesignation and consolidation
+    of X9.24-1-2017, X9.24-2-2021, X9.24-3-2017) PINS: Aug 1, 2025 | New Project Initiated'
+  type: provenance
+- content: revision, redesignation and consolidation of X9.24-1-2017, X9.24-2-2021,
+    X9.24-3-2017
+  type: action
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: proposed
+  substage:
+    content: new-project-initiated
+ext:
+  doctype:
+    content: standard
+  flavor: ansi

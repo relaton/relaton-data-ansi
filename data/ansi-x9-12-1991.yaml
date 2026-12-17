@@ -1,0 +1,60 @@
+---
+id: ANSIX9121991
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifications for Fully Registered Municipal Securities
+source:
+- type: pdf
+  content: https://share.ansi.org/Shared%20Documents/Standards%20Activities/American%20National%20Standards/Approved%20and%20Proposed%20ANS%20Lists/Approved%20ANS.pdf
+- type: archive
+  content: https://web.archive.org/web/20261021055819id_/https://share.ansi.org/shared%20documents/standards%20activities/american%20national%20standards/approved%20and%20proposed%20ans%20lists/approved%20ans.pdf
+docidentifier:
+- content: ANSI X9.12-1991
+  type: ANSI
+  primary: true
+docnumber: X9.12-1991
+date:
+- type: published
+  at: '1991'
+- type: approved
+  at: '2017-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://x9.org/
+    name:
+    - language: en
+      script: Latn
+      content: Accredited Standards Committee X9, Inc.
+    abbreviation:
+      content: ASC X9
+note:
+- content: 'Approved ANS 2026Oct (as of 2026-10-20), page 80, entry 42: ANSI X9.12-1991
+    (S2017), Specifications for Fully Registered Municipal Securities (stabilized
+    maintenance of ANSI X9.12-1991 (R2007)) PINS: Jan 27, 2017 | Public Review: Oct
+    13, 2017 | Final Action: Dec 18, 2017 Approved'
+  type: provenance
+- content: stabilized maintenance of ANSI X9.12-1991 (R2007)
+  type: action
+- content: Bibliographic metadata extracted from ANSI / ASC X9 public catalogue lists;
+    no abstract or full document text is reproduced. Standards remain copyrighted
+    by their publishers.
+  type: rights
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: approved
+  substage:
+    content: stabilized-maintenance
+ext:
+  doctype:
+    content: standard
+  flavor: ansi
